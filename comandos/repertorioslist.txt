@@ -1,0 +1,107 @@
+Arjun Appadurai — “capacidade de aspirar”: a desigualdade também limita a possibilidade de imaginar futuros melhores, útil para discutir mobilidade social, educação e juventude.
+Miranda Fricker — “injustiça epistêmica”: certas pessoas têm sua palavra desacreditada por preconceitos, enquanto seus conhecimentos são ignorados; aplicável a racismo, saúde e comunidades tradicionais.
+James C. Scott — “legibilidade do Estado”: instituições simplificam realidades complexas para administrá-las, podendo apagar necessidades locais; útil em políticas públicas e populações invisibilizadas.
+Elinor Ostrom — gestão de bens comuns: comunidades podem criar regras coletivas eficazes para cuidar de recursos compartilhados; repertório para meio ambiente e participação social.
+Amartya Sen — desenvolvimento como liberdade: desenvolvimento não é apenas renda, mas ampliação das oportunidades reais de viver, estudar, participar e escolher.
+Georg Simmel — o estrangeiro: quem pertence e, ao mesmo tempo, é tratado como alguém de fora ajuda a analisar xenofobia, migração e exclusão social.
+Albert O. Hirschman — “saída, voz e lealdade”: diante de uma instituição falha, pessoas podem abandoná-la, protestar ou permanecer; útil para discutir participação política e serviços públicos.
+Donna Haraway — saberes situados: todo conhecimento parte de uma posição concreta; ajuda a defender a inclusão de experiências diversas na formulação de políticas.
+Langdon Winner — artefatos têm política: tecnologias e infraestruturas podem incorporar escolhas de poder; útil para discutir algoritmos, acessibilidade e desigualdade digital.
+Ruha Benjamin — “New Jim Code”: sistemas tecnológicos podem reproduzir desigualdades sob aparência de neutralidade; aplicável a reconhecimento facial, seleção automatizada e discriminação.
+Safiya Umoja Noble — algoritmos de opressão: mecanismos de busca podem reproduzir estereótipos e hierarquias sociais; repertório para racismo digital e responsabilidade das plataformas.
+Virginia Eubanks — automação da desigualdade: sistemas automatizados usados em serviços sociais podem prejudicar justamente quem mais depende deles.
+Shoshana Zuboff — capitalismo de vigilância: dados comportamentais viram recursos econômicos, levantando questões sobre privacidade, autonomia e poder das plataformas.
+James Bridle — “Nova Idade das Trevas”: a complexidade tecnológica pode tornar sistemas decisórios opacos até para quem é afetado por eles; útil para transparência digital.
+Byung-Chul Han — sociedade do desempenho: a pressão para produzir e otimizar a si mesmo transforma o indivíduo em fiscal de sua própria produtividade; útil para discutir trabalho e saúde mental.
+Hartmut Rosa — aceleração social: a sensação de que tudo precisa acontecer mais rápido pode reduzir o tempo para reflexão, convivência e participação democrática.
+Eva Illouz — emoções no capitalismo: sentimentos e relações passam a ser organizados por lógicas de mercado e desempenho; útil para discutir consumo, redes sociais e relações humanas.
+Richard Sennett — corrosão do caráter: trabalhos instáveis e de curto prazo dificultam construir continuidade, identidade profissional e vínculos coletivos.
+Arlie Russell Hochschild — trabalho emocional: certas profissões exigem administrar sentimentos e demonstrar emoções esperadas; útil para discutir precarização e invisibilidade do cuidado.
+Silvia Federici — reprodução social: tarefas domésticas e de cuidado sustentam a economia, embora sejam frequentemente desvalorizadas e distribuídas de forma desigual.
+Joan Tronto — ética do cuidado: cuidar é uma responsabilidade política e coletiva, não apenas um dever privado das famílias; útil para envelhecimento, deficiência e políticas sociais.
+Carol Gilligan — ética do cuidado: decisões morais também envolvem relações, dependência e responsabilidade, dimensões muitas vezes deixadas de lado em debates públicos.
+Maria Puig de la Bellacasa — cuidado como prática sociomaterial: manter pessoas, objetos e ambientes exige trabalho contínuo, geralmente invisível; útil para saneamento e sustentabilidade.
+Achille Mbembe — necropolítica: o poder pode determinar quais grupos ficam mais expostos à morte e à violência; repertório para desigualdade territorial e violência estatal.
+Abdias do Nascimento — genocídio do negro brasileiro: crítica à persistência de estruturas racistas no país; útil para analisar desigualdades raciais e apagamento histórico.
+Lélia Gonzalez — amefricanidade: conceito que evidencia a centralidade das experiências afro-latino-americanas na formação cultural do continente.
+Beatriz Nascimento — quilombo como continuidade histórica: quilombos podem ser entendidos como formas persistentes de organização, memória e resistência negra.
+Carolina Maria de Jesus — “Quarto de Despejo”: o diário expõe fome, pobreza urbana e exclusão a partir da perspectiva de quem as vivencia.
+Conceição Evaristo — escrevivência: escrita que nasce da experiência vivida, especialmente de mulheres negras, desafia o apagamento de vozes sociais.
+Milton Santos — cidadania mutilada: o acesso desigual a direitos e serviços impede que a cidadania se realize plenamente para todos.
+Milton Santos — meio técnico-científico-informacional: a distribuição desigual de infraestrutura e tecnologia organiza oportunidades e exclusões no território.
+Josué de Castro — “Geografia da Fome”: a fome é fenômeno social e político, não simples resultado inevitável da falta de alimentos.
+Carlo Ginzburg — micro-história: casos individuais, quando examinados com atenção, revelam estruturas sociais mais amplas; útil para mostrar como estatísticas ganham dimensão humana.
+Michel-Rolph Trouillot — silenciamento da história: o poder influencia quais acontecimentos são registrados, narrados e lembrados; aplicável à memória coletiva e ao currículo escolar.
+Achille Mbembe — crítica da razão negra: categorias raciais foram construídas historicamente e usadas para justificar hierarquias e exploração.
+Pierre Nora — lugares de memória: monumentos, arquivos e celebrações selecionam o que uma sociedade decide recordar; útil para patrimônio e memória histórica.
+Françoise Vergès — crítica ao feminismo civilizatório: políticas apresentadas como emancipadoras podem ignorar exploração econômica e desigualdades globais.
+Kimberlé Crenshaw — interseccionalidade: diferentes formas de desigualdade se cruzam e produzem experiências específicas que análises isoladas não captam.
+Patricia Hill Collins — matriz de dominação: raça, classe, gênero e outras relações de poder se articulam nas instituições e na vida cotidiana.
+Boaventura de Sousa Santos — ecologia de saberes: conhecimentos científicos e comunitários podem dialogar sem que um apague automaticamente o outro.
+Vandana Shiva — monoculturas da mente: a imposição de um único modelo de conhecimento ou produção pode apagar diversidade cultural e ecológica.
+Anna Tsing — “O cogumelo no fim do mundo”: a vida em paisagens degradadas mostra como sobrevivência, economia e ecologia se entrelaçam em cenários de crise.
+Rob Nixon — violência lenta: danos ambientais graduais e dispersos costumam receber menos atenção que catástrofes imediatas, embora afetem comunidades por décadas.
+Elin Kelsey — esperança ambiental: narrativas que mostram soluções coletivas podem ampliar a capacidade de agir diante da crise climática, sem negar sua gravidade.
+Bruno Latour — política da natureza: decisões ambientais envolvem redes de humanos, tecnologias, animais e ecossistemas, exigindo repensar quem é considerado na política.
+Donna Haraway — “ficar com o problema”: em vez de esperar uma solução tecnológica milagrosa, é preciso construir respostas coletivas e situadas para crises complexas.
+Kate Raworth — economia donut: uma sociedade deve garantir condições dignas de vida sem ultrapassar limites ecológicos; útil para desenvolvimento sustentável.
+Tim Jackson — prosperidade sem crescimento: bem-estar social não precisa depender indefinidamente do aumento do consumo material.
+Viktor Frankl — busca de sentido: a experiência humana não se reduz a conforto ou produtividade; pode ajudar a discutir dignidade e propósito, sem substituir políticas públicas.
+Albert Bandura — desengajamento moral: pessoas justificam danos ao minimizar consequências ou transferir responsabilidades; útil para violência coletiva e discurso de ódio.
+Solomon Asch — conformidade social: a pressão do grupo pode levar indivíduos a concordar publicamente com opiniões que não sustentam em privado.
+Stanley Milgram — obediência à autoridade: situações hierárquicas podem favorecer a obediência a ordens problemáticas, tema relevante para ética institucional.
+Elisabeth Noelle-Neumann — espiral do silêncio: pessoas podem ocultar opiniões quando acreditam que serão rejeitadas pela maioria, reduzindo a diversidade no debate público.
+Albert O. Hirschman — retórica da reação: argumentos contra mudanças sociais frequentemente alegam que elas terão efeitos perversos, serão inúteis ou ameaçarão conquistas anteriores.
+Dan Ariely — economia comportamental: decisões cotidianas são influenciadas por contexto e vieses, o que ajuda a explicar por que informação isolada nem sempre muda comportamentos.
+Amos Tversky e Daniel Kahneman — heurísticas e vieses: julgamentos rápidos podem distorcer a percepção de risco e evidências, inclusive em debates públicos.
+Elizabeth Anderson — igualdade democrática: igualdade significa que as pessoas possam se relacionar como cidadãs sem dominação ou humilhação, não apenas receber recursos idênticos.
+Philip Pettit — liberdade como não dominação: ser livre também significa não estar sujeito ao poder arbitrário de outra pessoa ou instituição.
+Iris Marion Young — injustiça estrutural: problemas sociais podem resultar de processos comuns e institucionais, mesmo sem um único agente responsável por todo o dano.
+Amartya Sen e Martha Nussbaum — abordagem das capacidades: avaliar justiça exige observar quais oportunidades reais as pessoas têm para desenvolver suas vidas.
+James Baldwin — a história não é passado morto: ignorar injustiças históricas dificulta compreender desigualdades que continuam organizando o presente.
+Ursula K. Le Guin — “Os que se afastam de Omelas”: uma sociedade aparentemente feliz pode depender do sofrimento oculto de alguém; útil para discutir custos invisíveis do progresso.
+Octavia E. Butler — “Parábola do Semeador”: a ficção mostra como desigualdade, crise ambiental e fragilidade institucional podem se reforçar mutuamente.
+José Saramago — “Ensaio sobre a Cegueira”: a crise coletiva revela fragilidades éticas e institucionais quando a solidariedade desaparece.
+José Saramago — “A Caverna”: a transformação de um centro comercial em força organizadora da vida ajuda a discutir consumismo e exclusão.
+Jorge Luis Borges — “Funes, o Memorioso”: lembrar cada detalhe sem conseguir selecionar o relevante sugere que informação abundante não equivale a compreensão.
+Franz Kafka — “Diante da Lei”: a espera interminável diante de uma autoridade ilustra barreiras burocráticas e acesso desigual a direitos.
+Machado de Assis — “O Alienista”: a definição de normalidade pode se tornar instrumento de poder quando instituições classificam pessoas sem limites claros.
+Graciliano Ramos — “Vidas Secas”: a seca aparece ligada à pobreza, à exploração e à falta de acesso a direitos, e não apenas a um fenômeno natural.
+Rachel Carson — “Primavera Silenciosa”: a crítica aos pesticidas antecipou debates sobre impactos ambientais de tecnologias tratadas como progresso inevitável.
+Ursula K. Le Guin — “Aqueles que abandonam Omelas”: a prosperidade coletiva sustentada por uma vítima invisível ajuda a discutir exploração e desigualdade.
+Filme “O Dilema das Redes” (2020): dramatiza como plataformas podem otimizar engajamento e influenciar atenção, comportamento e debate público.
+Filme “Nunca, Raramente, Às Vezes, Sempre” (2020): evidencia obstáculos sociais e institucionais enfrentados por adolescentes ao buscar atendimento de saúde reprodutiva.
+Filme “Eu, Daniel Blake” (2016): mostra como burocracias digitais e administrativas podem impedir que pessoas vulneráveis acessem direitos básicos.
+Filme “Sorry We Missed You” (2019): retrata a precarização do trabalho mediado por plataformas e o custo humano da falsa autonomia.
+Documentário “Ilha das Flores” (1989): conecta consumo, descarte e desigualdade ao mostrar como a distribuição de recursos reflete hierarquias sociais.
+Documentário “O Dilema das Redes” (2020): permite discutir a lógica de engajamento e a necessidade de transparência e educação midiática.
+Documentário “Coded Bias” (2020): aborda vieses em sistemas de reconhecimento facial e a importância de auditoria tecnológica.
+Documentário “The Social Dilemma” (2020): explora incentivos econômicos das redes sociais e seus possíveis efeitos sobre atenção e comportamento.
+Convenção sobre os Direitos das Pessoas com Deficiência da ONU: estabelece a acessibilidade e a participação plena como direitos, não como favores.
+Convenção 169 da OIT: reconhece direitos de povos indígenas e tribais, incluindo consulta sobre medidas que os afetem diretamente.
+Objetivos de Desenvolvimento Sustentável da ONU: articulam erradicação da pobreza, igualdade, saúde, educação e proteção ambiental como metas interdependentes.
+Lei Brasileira de Inclusão (Lei 13.146/2015): reforça que a deficiência resulta também de barreiras sociais, urbanísticas, comunicacionais e atitudinais.
+Lei de Acesso à Informação (Lei 12.527/2011): oferece base para defender transparência pública e controle social das instituições.
+Marco Civil da Internet (Lei 12.965/2014): estabelece princípios, garantias, direitos e deveres para o uso da internet no Brasil.
+Lei Geral de Proteção de Dados (Lei 13.709/2018): permite discutir controle de dados pessoais, transparência e limites ao tratamento de informações.
+Estatuto da Cidade (Lei 10.257/2001): relaciona planejamento urbano à função social da cidade e à gestão democrática.
+Política Nacional de Resíduos Sólidos (Lei 12.305/2010): fundamenta debates sobre responsabilidade compartilhada, reciclagem e destinação de resíduos.
+Princípio da precaução: diante de risco plausível de dano grave, a incerteza científica não deve servir automaticamente como justificativa para inação.
+Princípio do poluidor-pagador: quem causa impactos ambientais deve arcar com os custos de prevenção e reparação, evitando transferi-los à sociedade.
+Desenho universal: espaços, produtos e serviços devem ser concebidos para atender à maior diversidade de pessoas possível desde o início.
+Justiça intergeracional: decisões presentes devem considerar os direitos e as condições de vida das gerações futuras.
+Externalidades: custos de uma atividade podem recair sobre terceiros que não participaram da decisão, como moradores afetados pela poluição.
+Tragédia dos comuns: recursos compartilhados podem ser degradados quando incentivos individuais ignoram os custos coletivos; a gestão comunitária, porém, pode evitar esse resultado.
+Assimetria informacional: quando uma parte sabe muito mais que a outra, escolhas podem deixar de ser realmente livres ou bem informadas.
+Obsolescência programada: produtos concebidos para durar pouco ou perder utilidade rapidamente estimulam descarte e consumo recorrente.
+Divisão digital de segundo nível: além de ter ou não internet, importa saber se a pessoa dispõe de equipamento, habilidades e condições para aproveitar a conexão.
+Arquitetura de escolha: a forma como opções são organizadas influencia decisões; políticas podem facilitar escolhas benéficas sem eliminar a liberdade individual.
+Desertos alimentares: algumas regiões têm acesso limitado a alimentos frescos e nutritivos, mostrando que escolhas alimentares dependem também do território.
+Ilhas de calor urbanas: a falta de árvores e a concentração de superfícies impermeáveis elevam temperaturas e distribuem riscos de modo desigual.
+Infraestrutura invisível: redes de água, esgoto, energia, transporte e dados só ganham atenção quando falham, embora sustentem a vida cotidiana.
+Desigualdade de tempo: longos deslocamentos e trabalho de cuidado reduzem o tempo disponível para estudo, lazer, participação política e descanso.
+Justiça linguística: quando serviços públicos não consideram diferentes formas de comunicação e idiomas, o acesso a direitos se torna desigual.
+Memória institucional: organizações que não registram decisões e aprendizados tendem a repetir erros e dificultar a responsabilização.
+Alfabetização algorítmica: compreender que sistemas automatizados são construídos por pessoas e dados ajuda a questionar resultados apresentados como neutros.
+Interoperabilidade pública: sistemas digitais que não se comunicam podem obrigar cidadãos a repetir documentos e informações, ampliando barreiras burocráticas.
+Solidão como questão coletiva: vínculos sociais dependem também de desenho urbano, condições de trabalho, espaços públicos e políticas de convivência.
